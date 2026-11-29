@@ -4,13 +4,17 @@ import BaseButton from '@/components/BaseButton.vue'
 import BookList from '@/components/BookList.vue'
 import SearchBar from '@/components/SearchBar.vue'
 import { useBooks } from '@/composables/useBooks'
+import { useDebounce } from '@/composables/useDebounce'
+import { useFavoritesStore } from '@/stores/favorites'
 
 const { books, loading, error, load } = useBooks()
-const query = ref('')
+const rawQuery = ref('')
+const query = useDebounce(rawQuery, 300)
 const category = ref('')
 const sort = ref('title')
 const page = ref(1)
 const PER_PAGE = 8
+const favorites = useFavoritesStore()
 
 const filtered = computed(() => {
   const normalizedQuery = query.value.trim().toLowerCase()
@@ -51,7 +55,7 @@ onMounted(load)
 
     <template v-else>
       <section class="catalogue-view__controls" aria-label="Filtres du catalogue">
-        <SearchBar v-model="query" />
+        <SearchBar v-model="rawQuery" />
         <label>
           Catégorie
           <select v-model="category">
@@ -69,7 +73,12 @@ onMounted(load)
       </section>
 
       <p v-if="!filtered.length">Aucun résultat.</p>
-      <BookList v-else :books="visible" />
+      <BookList
+        v-else
+        :books="visible"
+        :favorites="favorites.ids"
+        @toggle-favorite="favorites.toggle"
+      />
 
       <nav v-if="filtered.length" aria-label="Pagination" class="catalogue-view__pagination">
         <button type="button" :disabled="page === 1" @click="page--">Précédent</button>

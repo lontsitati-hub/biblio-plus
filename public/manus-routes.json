@@ -1,1 +1,1 @@
-{"routes":[{"path":"/","title":"Accueil"},{"path":"/catalogue","title":"Catalogue"},{"path":"/livres/:id","title":"Détail du livre"},{"path":"/contact","title":"Contact"}]}
+{"routes":[{"path":"/","title":"Accueil"},{"path":"/catalogue","title":"Catalogue"},{"path":"/livres/:id","title":"Détail du livre"},{"path":"/contact","title":"Contact"},{"path":"/favoris","title":"Favoris"}]}

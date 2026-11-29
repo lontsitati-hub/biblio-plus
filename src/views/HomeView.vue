@@ -1,12 +1,15 @@
 <script setup>
 import { computed, onMounted, ref } from 'vue'
 import BaseButton from '@/components/BaseButton.vue'
+import BookCarousel from '@/components/BookCarousel.vue'
 import BookList from '@/components/BookList.vue'
 import SearchBar from '@/components/SearchBar.vue'
 import { useBooks } from '@/composables/useBooks'
+import { useFavoritesStore } from '@/stores/favorites'
 
 const query = ref('')
 const { books, loading, error, load } = useBooks()
+const favorites = useFavoritesStore()
 
 const featured = computed(() =>
   books.value.filter((book) =>
@@ -33,10 +36,20 @@ onMounted(load)
 
     <p v-if="loading" role="status">Chargement…</p>
     <p v-else-if="error" role="alert">{{ error }}</p>
-    <section v-else aria-labelledby="featured-title">
-      <h2 id="featured-title">Coups de cœur</h2>
-      <BookList :books="featured.slice(0, 6)" />
-    </section>
+    <template v-else>
+      <section aria-labelledby="carousel-title">
+        <h2 id="carousel-title">Coups de cœur</h2>
+        <BookCarousel :items="books.slice(0, 5)" />
+      </section>
+      <section aria-labelledby="results-title">
+        <h2 id="results-title">Résultats</h2>
+        <BookList
+          :books="featured.slice(0, 6)"
+          :favorites="favorites.ids"
+          @toggle-favorite="favorites.toggle"
+        />
+      </section>
+    </template>
   </div>
 </template>
 
