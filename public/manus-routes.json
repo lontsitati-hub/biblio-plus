@@ -1,1 +1,1 @@
-{"routes":[{"path":"/","title":"Biblio+"},{"path":"/about","title":"À propos"}]}
+{"routes":[{"path":"/","title":"Accueil"},{"path":"/catalogue","title":"Catalogue"},{"path":"/livres/:id","title":"Détail du livre"},{"path":"/contact","title":"Contact"}]}

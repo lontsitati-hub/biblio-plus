@@ -3,9 +3,10 @@ import { computed, onMounted, ref } from 'vue'
 import BaseButton from '@/components/BaseButton.vue'
 import BookList from '@/components/BookList.vue'
 import SearchBar from '@/components/SearchBar.vue'
+import { useBooks } from '@/composables/useBooks'
 
-const books = ref([])
 const query = ref('')
+const { books, loading, error, load } = useBooks()
 
 const featured = computed(() =>
   books.value.filter((book) =>
@@ -13,10 +14,7 @@ const featured = computed(() =>
   ),
 )
 
-onMounted(async () => {
-  const response = await fetch(`${import.meta.env.BASE_URL}data/books.json`)
-  books.value = await response.json()
-})
+onMounted(load)
 </script>
 
 <template>
@@ -33,7 +31,9 @@ onMounted(async () => {
       <SearchBar v-model="query" />
     </section>
 
-    <section aria-labelledby="featured-title">
+    <p v-if="loading" role="status">Chargement…</p>
+    <p v-else-if="error" role="alert">{{ error }}</p>
+    <section v-else aria-labelledby="featured-title">
       <h2 id="featured-title">Coups de cœur</h2>
       <BookList :books="featured.slice(0, 6)" />
     </section>
