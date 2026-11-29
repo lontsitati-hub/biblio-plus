@@ -13,7 +13,7 @@ const open = ref(false)
       @click="open = !open"
       @keydown.esc="open = false"
     >
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v5M5.6 6.6l3.5 3.5M3 13h5M5.6 19.4l3.5-3.5M19 13h-5M18.4 19.4l-3.5-3.5M18.4 6.6l-3.5 3.5" /><circle cx="12" cy="13" r="3" /></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.35 4.15a2.5 2.5 0 0 0 1.62 1.62L19.12 10l-4.15 1.35a2.5 2.5 0 0 0-1.62 1.62L12 17.12l-1.35-4.15a2.5 2.5 0 0 0-1.62-1.62L4.88 10l4.15-1.35a2.5 2.5 0 0 0 1.62-1.62L12 3Z" /><path d="m19 15 .55 1.7a1.5 1.5 0 0 0 .98.98l1.7.55-1.7.55a1.5 1.5 0 0 0-.98.98L19 17.46l-.55-1.7a1.5 1.5 0 0 0-.98-.98L15.77 15l1.7-.55a1.5 1.5 0 0 0 .98-.98L19 15Z" /></svg>
       <span>Services</span>
       <svg class="nav__chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>
     </button>
@@ -55,7 +55,8 @@ const open = ref(false)
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
-  stroke-width: 1.8;
+  stroke-width: 1.7;
+  overflow: visible;
 }
 
 .nav__chevron {
