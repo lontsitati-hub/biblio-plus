@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "Le Petit Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "category": "Roman",
+    "year": 1943,
+    "available": true,
+    "cover": "/covers/petit-prince.jpg",
+    "summary": "Un aviateur échoué dans le désert rencontre un petit prince."
+  },
+  {
+    "id": 2,
+    "title": "Germinal",
+    "author": "Émile Zola",
+    "category": "Roman",
+    "year": 1885,
+    "available": false,
+    "cover": "/covers/germinal.jpg",
+    "summary": "Étienne Lantier découvre les conditions de vie des mineurs du Nord."
+  },
+  {
+    "id": 3,
+    "title": "Matilda",
+    "author": "Roald Dahl",
+    "category": "Jeunesse",
+    "year": 1988,
+    "available": true,
+    "cover": "/covers/matilda.jpg",
+    "summary": "Une jeune lectrice développe des pouvoirs extraordinaires."
+  },
+  {
+    "id": 4,
+    "title": "Vingt mille lieues sous les mers",
+    "author": "Jules Verne",
+    "category": "Roman",
+    "year": 1870,
+    "available": true,
+    "cover": "/covers/vingt-mille-lieues.jpg",
+    "summary": "Le professeur Aronnax explore les océans à bord du Nautilus."
+  },
+  {
+    "id": 5,
+    "title": "Les Misérables",
+    "author": "Victor Hugo",
+    "category": "Roman",
+    "year": 1862,
+    "available": false,
+    "cover": "/covers/les-miserables.jpg",
+    "summary": "Le destin de Jean Valjean dans la France du XIXe siècle."
+  },
+  {
+    "id": 6,
+    "title": "Le Petit Nicolas",
+    "author": "René Goscinny",
+    "category": "Jeunesse",
+    "year": 1959,
+    "available": true,
+    "cover": "/covers/petit-nicolas.jpg",
+    "summary": "Les aventures et les bêtises quotidiennes d’un écolier."
+  },
+  {
+    "id": 7,
+    "title": "L’Odyssée",
+    "author": "Homère",
+    "category": "Roman",
+    "year": -800,
+    "available": true,
+    "cover": "/covers/odyssee.jpg",
+    "summary": "Ulysse tente de rentrer chez lui après la guerre de Troie."
+  },
+  {
+    "id": 8,
+    "title": "Une histoire populaire des États-Unis",
+    "author": "Howard Zinn",
+    "category": "Documentaire",
+    "year": 1980,
+    "available": false,
+    "cover": "/covers/histoire-populaire.jpg",
+    "summary": "Une lecture critique de l’histoire sociale et politique américaine."
+  },
+  {
+    "id": 9,
+    "title": "Le merveilleux voyage de Nils Holgersson",
+    "author": "Selma Lagerlöf",
+    "category": "Jeunesse",
+    "year": 1906,
+    "available": true,
+    "cover": "/covers/nils-holgersson.jpg",
+    "summary": "Nils découvre la Suède au cours d’un voyage aérien extraordinaire."
+  },
+  {
+    "id": 10,
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "category": "Documentaire",
+    "year": 2011,
+    "available": true,
+    "cover": "/covers/sapiens.jpg",
+    "summary": "Une synthèse de l’histoire de l’humanité, des origines à nos jours."
+  },
+  {
+    "id": 11,
+    "title": "Le Tour du monde en quatre-vingts jours",
+    "author": "Jules Verne",
+    "category": "Roman",
+    "year": 1872,
+    "available": true,
+    "cover": "/covers/tour-du-monde.jpg",
+    "summary": "Phileas Fogg relève le défi de faire le tour du monde en 80 jours."
+  },
+  {
+    "id": 12,
+    "title": "La planète des singes",
+    "author": "Pierre Boulle",
+    "category": "Roman",
+    "year": 1963,
+    "available": false,
+    "cover": "/covers/planete-des-singes.jpg",
+    "summary": "Des voyageurs découvrent une planète où les singes dominent les humains."
+  }
+]
